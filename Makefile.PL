@@ -3,8 +3,10 @@ use ExtUtils::MakeMaker;
 
 WriteMakefile(
     NAME => 'MooseX::Types::StrictScalarTypes',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
             repository => 'https://github.com/DrHyde/perl-modules-MooseX-Types-StrictScalarTypes',
             bugtracker => 'https://github.com/DrHyde/perl-modules-MooseX-Types-StrictScalarTypes/issues'
